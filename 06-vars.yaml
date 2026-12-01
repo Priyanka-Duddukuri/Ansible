@@ -1,6 +1,6 @@
 - name: demo on vars_files
-  hosts: local
-  connection: local
+  hosts: frontend
+  connection: frontend
   vars_files:
   - course.yaml
   tasks:
