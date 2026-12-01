@@ -4,6 +4,6 @@
   vars files:
   - course.yaml
   tasks:
-  -name: Print variables information
+  - name: Print variables information
     Debug:
     Message: "Hi , I am learning {{ COURSE }}, Trainer is {{ TRAINER }}, Duration is {{ DURATION }}"
