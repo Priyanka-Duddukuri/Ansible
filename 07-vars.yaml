@@ -1,16 +1,34 @@
-- name: Demo on prompt
+# - name: Demo on prompt
+#   hosts: local
+#   connection: local
+#   vars_prompt: 
+#     - name: username
+#       prompt: "Enter username"
+#       Private: false
+
+#     - name: username
+#       prompt: "Enter password"
+#       Private: true
+
+#   tasks: 
+#   - name: print information
+#     debug:
+#       Message: "username is {{ username}}, password is: {{ password }}"
+
+
+- name: demo on prompt
   hosts: local
   connection: local
   vars_prompt: 
     - name: username
-      prompt: "Enter username"
-      Private: false
+      prompt: "Please enter username"
+      private: false
 
-    - name: username
-      prompt: "Enter password"
-      Private: true
+    - name: password
+      prompt: "Please enter password"
+      private: true
 
-  tasks: 
+  tasks:
   - name: print information
     debug:
-      Message: "username is {{ username}}, password is: {{ password }}"
+      msg: "Username is: {{ username }}, password is: {{ password }}"
