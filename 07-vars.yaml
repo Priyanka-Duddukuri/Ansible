@@ -1,0 +1,16 @@
+- name: Demo on prompt
+  hosts: local
+  connection: local
+  vars_prompt: 
+    - name: username
+      prompt: "Enter username"
+      Private: false
+
+    - name: username
+      prompt: "Enter Password"
+      Private: true
+
+  tasks: 
+  - name: print information
+    debug:
+    Message: "username is {{ Username}}, password is: {{ Password }}"
