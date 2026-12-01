@@ -7,10 +7,10 @@
       Private: false
 
     - name: username
-      prompt: "Enter Password"
+      prompt: "Enter password"
       Private: true
 
   tasks: 
   - name: print information
     debug:
-    Message: "username is {{ Username}}, password is: {{ Password }}"
+      Message: "username is {{ username}}, password is: {{ password }}"
