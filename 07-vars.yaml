@@ -4,11 +4,11 @@
   vars_prompt: 
     - name: username
       prompt: "Enter username"
-      Private: false
+      private: false
 
     - name: password
       prompt: "Enter password"
-      Private: true
+      private: true
 
   tasks: 
   - name: print information
