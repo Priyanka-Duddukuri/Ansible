@@ -1,6 +1,6 @@
 - name: demo on inventory variables
   hosts: frontend
-  connection: frontend
+  # connection: frontend
   tasks:
   - name: print information
     debug:
