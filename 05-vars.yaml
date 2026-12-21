@@ -1,0 +1,13 @@
+- name: demo on task level variables
+  hosts: localhost
+  connection: local
+  vars:
+    COURSE: "Ansible"
+    TRAINER: "sivakumar"
+    DURATION: "150 hrs"
+  tasks:
+  - name: print information
+    vars:
+      COURSE: "devsecops with aiops"
+    debug:
+      msg: "Hi i am learning {{ COURSE }}, Trainer is {{ TRAINER }}, duration is {{ DURATION }}"
