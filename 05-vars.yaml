@@ -7,7 +7,7 @@
     DURATION: "150 hrs"
   tasks:
   - name: print information
-    vars:
-      COURSE: "devsecops with aiops"
+    # vars:
+    #   COURSE: "devsecops with aiops"
     debug:
       msg: "Hi i am learning {{ COURSE }}, Trainer is {{ TRAINER }}, duration is {{ DURATION }}"
